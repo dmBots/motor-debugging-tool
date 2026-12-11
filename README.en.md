@@ -8,12 +8,12 @@ This document matches the files that currently exist in this directory and is in
 
 The repository root currently includes these runnable assets:
 
-- `Windows/x86_64/DMTool-2.2.2.2-hotfix.exe`
-- `Linux/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz`
-- `Linux/arm64/DMTool-v2.2.2.2-hotfix-arm64.tar.gz`
-- `MacOS/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.app.zip`
-- `MacOS/arm64/DMTool-v2.2.2.2-hotfix-arm64.app.zip`
-- `DMTool上位机软件说明书.pdf`
+- `Windows/x86_64/DMTool-2.2.4.0.exe`
+- `Linux/x86_64/DMTool-v2.2.4.0-x86_64.AppImage.tar.gz`
+- `Linux/arm64/DMTool-v2.2.4.0-arm64.tar.gz`
+- `MacOS/x86_64/DMTool-v2.2.4.0-x86_64.app.zip`
+- `MacOS/arm64/DMTool-v2.2.4.0-arm64.app.zip`
+- `DM-USB2FDCAN Debug Tool User Manual V1.1 2026-12-01  .pdf`
 
 > Note: Linux and macOS artifacts are distributed as `tar.gz` / `zip` archives. The executable permissions are preserved inside the archives, so the programs can be run directly after extraction. See "Executable permissions" at the end of this document for details.
 
@@ -21,18 +21,18 @@ The repository root currently includes these runnable assets:
 
 Applicable file:
 
-- `Windows/x86_64/DMTool-2.2.2.2-hotfix.exe`
+- `Windows/x86_64/DMTool-2.2.4.0.exe`
 
 How to use it:
 
 1. Open `Windows/x86_64/`
-2. Double-click `DMTool-2.2.2.2-hotfix.exe`
+2. Double-click `DMTool-2.2.4.0.exe`
 3. If Windows SmartScreen blocks the app on first launch, choose "More info" and continue
 
 Notes:
 
 - Only the `x86_64` Windows package is provided in this directory.
-- For driver, permission, or serial-port access issues, check `DMTool上位机软件说明书.pdf` first.
+- For driver, permission, or serial-port access issues, check `DM-USB2FDCAN Debug Tool User Manual V1.1 2026-12-01  .pdf` first.
 
 ## Linux
 
@@ -40,7 +40,7 @@ Notes:
 
 Applicable file:
 
-- `Linux/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz`
+- `Linux/x86_64/DMTool-v2.2.4.0-x86_64.AppImage.tar.gz`
 
 Run steps:
 
@@ -48,22 +48,22 @@ Run steps:
 2. Extract the archive:
 
 ```bash
-tar -xzf DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz
+tar -xzf DMTool-v2.2.4.0-x86_64.AppImage.tar.gz
 ```
 
-This produces `DMTool-v2.2.2.2-hotfix-x86_64.AppImage` and `arch_lib_install.sh`, both with executable permissions preserved.
+This produces `DMTool-v2.2.4.0-x86_64.AppImage` and `arch_lib_install.sh`, both with executable permissions preserved.
 
 3. Run the app:
 
 ```bash
-./DMTool-v2.2.2.2-hotfix-x86_64.AppImage
+./DMTool-v2.2.4.0-x86_64.AppImage
 ```
 
 ### arm64
 
 Applicable file:
 
-- `Linux/arm64/DMTool-v2.2.2.2-hotfix-arm64.tar.gz`
+- `Linux/arm64/DMTool-v2.2.4.0-arm64.tar.gz`
 
 Run steps:
 
@@ -71,7 +71,7 @@ Run steps:
 2. Extract the archive:
 
 ```bash
-tar -xzf DMTool-v2.2.2.2-hotfix-arm64.tar.gz
+tar -xzf DMTool-v2.2.4.0-arm64.tar.gz
 ```
 
 3. Enter the extracted directory and run the start script:
@@ -129,8 +129,8 @@ After that, log out and back in before launching DMTool.
 
 Applicable files:
 
-- Intel: `MacOS/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.app.zip`
-- Apple Silicon: `MacOS/arm64/DMTool-v2.2.2.2-hotfix-arm64.app.zip`
+- Intel: `MacOS/x86_64/DMTool-v2.2.4.0-x86_64.app.zip`
+- Apple Silicon: `MacOS/arm64/DMTool-v2.2.4.0-arm64.app.zip`
 
 How to use it:
 
@@ -159,12 +159,12 @@ chmod +x <file>
 
 ## Additional Documentation
 
-- Full user guide: `DMTool上位机软件说明书.pdf`
+- Full user guide: `DM-USB2FDCAN Debug Tool User Manual V1.1 2026-12-01  .pdf`
 - Release history: [`CHANGELOG.en.md`](./CHANGELOG.en.md)
 
 ## Version
 
-- DMTool version in this directory: `2.2.2.2` (hotfix build)
+- DMTool version in this directory: `2.2.4.0`
 
 #### Copyright and Third-Party Agreements
 

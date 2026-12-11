@@ -4,6 +4,50 @@
 
 #### Version Update Notes
 
+- **[V2.2.4.0] - 2026.12.2**
+
+  ##### Main Updates:
+
+  - Adjusted parameter naming in the parameter settings interface
+
+  ##### Bug Fixes:
+
+  - Fixed UART firmware upgrade failure for the legacy-framework bare boot
+  - Fixed CANFD module compatibility
+  - Fixed motor firmware being unexpectedly cleared when closing the device
+  - Fixed bus-off issue on CANFD single-channel module (new hardware) with V2 firmware at 5M (requires re-updating and saving the baud rate once)
+  - Fixed parameter fool-proofing false positives (forced enabling of post-write verification)
+  - Fixed CAN task timeout caused by CAN frame error accumulation
+  - Fixed firmware upgrade progress bar jumping for CANFD modules
+
+- **[V2.2.3.0] - 2026.11.24**
+
+  ##### Main Updates:
+
+  - Automatically detect new and legacy motor protocols
+  - Added F12 special motor
+
+  ##### Bug Fixes:
+
+  - Fixed the device matching issue for already-opened CANFD modules
+  - Fixed CAN upgrade failure with the F12 motor's new bootloader
+  - Firmware fool-proofing and similar features are automatically disabled under the new protocol
+  - Upgrade/calibration/identification/modulation operations are blocked during periodic debug sending
+
+- **[V2.2.2.3] - 2026.11.9**
+
+  ##### Main Updates:
+
+  - Added a task emergency-stop feature to the status bar
+
+  ##### Bug Fixes:
+
+  - Fixed the v3 output shaft calibration 03 error
+  - Correctly clear the read-parameter indicator on the debug page
+  - Fixed incorrect firmware fool-proofing
+  - KP_/KD_MAX are treated as unsupported registers when NaN
+  - Fixed the queue-sending UI lock
+
 - **[V2.2.2.2] - 2026.11.4**
 
   ##### Bug Fixes:

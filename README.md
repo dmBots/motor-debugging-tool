@@ -8,12 +8,12 @@
 
 当前仓库根目录包含以下可执行资源：
 
-- `Windows/x86_64/DMTool-2.2.2.2-hotfix.exe`
-- `Linux/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz`
-- `Linux/arm64/DMTool-v2.2.2.2-hotfix-arm64.tar.gz`
-- `MacOS/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.app.zip`
-- `MacOS/arm64/DMTool-v2.2.2.2-hotfix-arm64.app.zip`
-- `DMTool上位机软件说明书.pdf`
+- `Windows/x86_64/DMTool-2.2.4.0.exe`
+- `Linux/x86_64/DMTool-v2.2.4.0-x86_64.AppImage.tar.gz`
+- `Linux/arm64/DMTool-v2.2.4.0-arm64.tar.gz`
+- `MacOS/x86_64/DMTool-v2.2.4.0-x86_64.app.zip`
+- `MacOS/arm64/DMTool-v2.2.4.0-arm64.app.zip`
+- `DM-USB2FDCAN 上位机 使用说明书V1.1 2026-12-01 .pdf`
 
 > 提示：Linux 与 macOS 的产物以 `tar.gz` / `zip` 归档形式提供，归档内已保留可执行权限，解压后可直接运行，详见文末「可执行权限说明」。
 
@@ -21,18 +21,18 @@
 
 适用文件：
 
-- `Windows/x86_64/DMTool-2.2.2.2-hotfix.exe`
+- `Windows/x86_64/DMTool-2.2.4.0.exe`
 
 使用方法：
 
 1. 进入 `Windows/x86_64/`
-2. 双击运行 `DMTool-2.2.2.2-hotfix.exe`
+2. 双击运行 `DMTool-2.2.4.0.exe`
 3. 首次运行如被系统拦截，选择“更多信息”后继续运行
 
 说明：
 
 - 当前目录只提供 `x86_64` Windows 安装包。
-- 如设备驱动、权限或串口访问存在问题，优先参考 `DMTool上位机软件说明书.pdf`。
+- 如设备驱动、权限或串口访问存在问题，优先参考 `DM-USB2FDCAN 上位机 使用说明书V1.1 2026-12-01 .pdf`。
 
 ## Linux
 
@@ -40,7 +40,7 @@
 
 适用文件：
 
-- `Linux/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz`
+- `Linux/x86_64/DMTool-v2.2.4.0-x86_64.AppImage.tar.gz`
 
 运行步骤：
 
@@ -48,22 +48,22 @@
 2. 解压归档：
 
 ```bash
-tar -xzf DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz
+tar -xzf DMTool-v2.2.4.0-x86_64.AppImage.tar.gz
 ```
 
-解压后得到 `DMTool-v2.2.2.2-hotfix-x86_64.AppImage` 与 `arch_lib_install.sh`，两者均已保留可执行权限。
+解压后得到 `DMTool-v2.2.4.0-x86_64.AppImage` 与 `arch_lib_install.sh`，两者均已保留可执行权限。
 
 3. 运行程序：
 
 ```bash
-./DMTool-v2.2.2.2-hotfix-x86_64.AppImage
+./DMTool-v2.2.4.0-x86_64.AppImage
 ```
 
 ### arm64
 
 适用文件：
 
-- `Linux/arm64/DMTool-v2.2.2.2-hotfix-arm64.tar.gz`
+- `Linux/arm64/DMTool-v2.2.4.0-arm64.tar.gz`
 
 运行步骤：
 
@@ -71,7 +71,7 @@ tar -xzf DMTool-v2.2.2.2-hotfix-x86_64.AppImage.tar.gz
 2. 解压归档：
 
 ```bash
-tar -xzf DMTool-v2.2.2.2-hotfix-arm64.tar.gz
+tar -xzf DMTool-v2.2.4.0-arm64.tar.gz
 ```
 
 3. 进入解压出的目录并运行启动脚本：
@@ -129,8 +129,8 @@ sudo usermod -aG uucp $USER
 
 适用文件：
 
-- Intel: `MacOS/x86_64/DMTool-v2.2.2.2-hotfix-x86_64.app.zip`
-- Apple Silicon: `MacOS/arm64/DMTool-v2.2.2.2-hotfix-arm64.app.zip`
+- Intel: `MacOS/x86_64/DMTool-v2.2.4.0-x86_64.app.zip`
+- Apple Silicon: `MacOS/arm64/DMTool-v2.2.4.0-arm64.app.zip`
 
 使用方法：
 
@@ -159,12 +159,12 @@ chmod +x <文件名>
 
 ## 配套文档
 
-- 详细使用说明：`DMTool上位机软件说明书.pdf`
+- 详细使用说明：`DM-USB2FDCAN 上位机 使用说明书V1.1 2026-12-01 .pdf`
 - 更新记录：[`CHANGELOG.md`](./CHANGELOG.md)
 
 ## 版本
 
-- 当前目录中的 DMTool 版本：`2.2.2.2`（hotfix 构建）
+- 当前目录中的 DMTool 版本：`2.2.4.0`
 
 #### 版权与第三方协议
 
